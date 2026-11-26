@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: vsphone-reg-discord-bot
+    runtime: python
+    buildCommand: chmod +x build.sh && ./build.sh
+    startCommand: python bot.py
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.11.9
